@@ -47,7 +47,5 @@ Check the `Makefile` for available test targets. Unit tests are provided in `tes
 - Fork, create a feature branch, add tests for new behavior, and open a pull request.
 - Keep changes focused and add documentation when you change input formats or behavior.
 
-<details>
 
-<summary>Do not open :3</summary>
-</details>
+```
